@@ -1,0 +1,42 @@
+[
+  {
+    "id": "flutter-intro",
+    "title": "Mengenal Flutter",
+    "summary": "Mulai memahami Flutter dan menyiapkan aplikasi pertamamu.",
+    "description": "Kenali Dart dan Flutter, lalu ikuti langkah awal untuk membuat aplikasi Flutter.",
+    "lessons": [
+      {
+        "id": "dart-flutter-intro",
+        "title": "Apa itu Dart dan Flutter?",
+        "videoId": "2kjp9yAKpT4",
+        "sourceUrl": "https://www.youtube.com/watch?v=2kjp9yAKpT4"
+      },
+      {
+        "id": "first-steps-flutter",
+        "title": "Langkah pertama dengan Flutter",
+        "videoId": "sE1M2EayFes",
+        "sourceUrl": "https://www.youtube.com/watch?v=sE1M2EayFes"
+      }
+    ]
+  },
+  {
+    "id": "flutter-widgets-layout",
+    "title": "Widget dan Layout Flutter",
+    "summary": "Pelajari widget dan cara Flutter menyusun elemen layar.",
+    "description": "Pahami widget sebagai blok penyusun UI dan aturan layout dasar Flutter.",
+    "lessons": [
+      {
+        "id": "anatomy-widget",
+        "title": "Mengenal struktur widget",
+        "videoId": "gyBUnaojFDg",
+        "sourceUrl": "https://www.youtube.com/watch?v=gyBUnaojFDg"
+      },
+      {
+        "id": "flutter-layout",
+        "title": "Layout dan constraints",
+        "videoId": "z8bY3XVAzgI",
+        "sourceUrl": "https://www.youtube.com/watch?v=z8bY3XVAzgI"
+      }
+    ]
+  }
+]
